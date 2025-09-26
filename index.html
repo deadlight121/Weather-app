@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Weather app</title>
+</head>
+<body>
+<div class="weather">
+</div>
+
+  <div class="wrapper"></div>
+  <div class="container">
+<header>
+  <div class="logo-container"><img src="assets/images/logo.svg" alt="" ></div>
+</header>
+
+
+<div class="start">
+
+<div class="title"><h1> How's the sky looking today?</h1></div>
+
+<div class="search">
+  <div class="input-area">
+    <img src="assets/images/icon-search.svg" alt="">
+    <input id="mainInput" type="text" placeholder="Search for a place...">
+  </div>
+  <button class="search-button">Search</button>
+</div>
+
+</div>
+
+<div class="main">
+<div class="main-square">
+  <div class="weather-display">
+  <div class="weather-loading loading">
+    <img src="assets/images/icon-loading.svg" alt="">
+    <p>Loading...</p>
+  </div>
+
+  <div class="place-and-date">
+    <h2 id="city"></h2>
+    <p id="date"></p>
+  </div>
+
+  <div class="degrees">
+    <div class="todayIcon"></div>
+    <span id="temp"></span>
+  </div>
+</div>
+  <div class="four-blocks">
+    <div class="small-block-1 small-block">
+      <span>Feels like</span>
+      <span class="feels-span info-span"></span>
+    </div>
+    <div class="small-block-2 small-block">
+      <span>Humidity</span>
+      <span class="humidity info-span"></span>
+    </div>
+    <div class="small-block-3 small-block">
+      <span>Wind</span>
+      <span class="wind info-span"></span>
+    </div>
+    <div class="small-block-4 small-block">
+      <span>Precipitation</span>
+      <span class="precipitation info-span"></span>
+    </div>
+  </div>
+
+  <h2 class="daily-h">Daily forecast</h2>
+
+  <div class="days-block">
+    <div class="day"><p class="day-name">—</p><img class="day-icon"><div class="daysTemp"><p class="day-max">—</p><p class="day-min">—</p></div></div>
+    <div class="day"><p class="day-name">—</p><img class="day-icon"><div class="daysTemp"><p class="day-max">—</p><p class="day-min">—</p></div></div>
+    <div class="day"><p class="day-name">—</p><img class="day-icon"><div class="daysTemp"><p class="day-max">—</p><p class="day-min">—</p></div></div>
+    <div class="day"><p class="day-name">—</p><img class="day-icon"><div class="daysTemp"><p class="day-max">—</p><p class="day-min">—</p></div></div>
+    <div class="day"><p class="day-name">—</p><img class="day-icon"><div class="daysTemp"><p class="day-max">—</p><p class="day-min">—</p></div></div>
+  </div>
+</div>
+<div class="main-column">
+  <h2>Hourly Forecast</h2>
+  <div class="hourlyBlock">
+    <div class="hour"><div class="hour-left"><img class="hour-icon"><p class="hour-time">—:—</p></div><p class="hour-temp">—</p></div>
+    <div class="hour"><div class="hour-left"><img class="hour-icon"><p class="hour-time">—:—</p></div><p class="hour-temp">—</p></div>
+    <div class="hour"><div class="hour-left"><img class="hour-icon"><p class="hour-time">—:—</p></div><p class="hour-temp">—</p></div>
+    <div class="hour"><div class="hour-left"><img class="hour-icon"><p class="hour-time">—:—</p></div><p class="hour-temp">—</p></div>
+    <div class="hour"><div class="hour-left"><img class="hour-icon"><p class="hour-time">—:—</p></div><p class="hour-temp">—</p></div>
+  </div>
+</div>
+</div>
+
+  </div>
+  <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
